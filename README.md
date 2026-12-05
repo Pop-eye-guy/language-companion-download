@@ -1,6 +1,6 @@
 # Language Companion for Android
 
-**[⬇ Download the app](https://github.com/Pop-eye-guy/language-companion-download/releases/latest/download/LanguageCompanion.apk)**
+**[⬇ Download the app](https://github.com/Pop-eye-guy/language-companion-download/raw/main/LanguageCompanion.apk)**
 
 1. Tap the link above on your Android phone.
 2. Open the downloaded file. If Android asks, allow installing from this source.
